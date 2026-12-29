@@ -71,6 +71,9 @@ p:last-child { margin-bottom: 0; }
 .bar button { flex: none; }
 .bar .icon { width: 44px; padding: 0; justify-content: center; border-color: var(--rule); }
 .bar .icon svg { width: 20px; height: 20px; fill: currentColor; }
+.bar .sun { display: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; }
+:root[data-mode="dark"] .bar .sun { display: block; }
+:root[data-mode="dark"] .bar .moon { display: none; }
 [data-menu] { display: none; }
 
 /* Opening screen */

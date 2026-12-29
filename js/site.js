@@ -5,19 +5,17 @@
   var $$ = function (s, el) { return Array.from((el || document).querySelectorAll(s)); };
   var root = document.documentElement, still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* Dark mode. The choice is remembered in this browser. */
+  /* Dark is the default. A visitor's own choice is remembered in this browser, and the script in the page head applies it before the first paint. */
   var mode = $('[data-dark]');
   function setMode(dark) {
     root.dataset.mode = dark ? 'dark' : 'light';
     mode.setAttribute('aria-pressed', String(dark));
   }
-  var saved = null;
-  try { saved = localStorage.getItem('mode'); } catch (e) { /* storage blocked */ }
-  setMode(saved === 'dark');
+  setMode(root.dataset.mode !== 'light');
   mode.addEventListener('click', function () {
     var dark = root.dataset.mode !== 'dark';
     setMode(dark);
-    try { localStorage.setItem('mode', dark ? 'dark' : 'light'); } catch (e) { /* storage blocked */ }
+    try { localStorage.setItem('look', dark ? 'dark' : 'light'); } catch (e) { /* storage blocked */ }
   });
 
   /* Menu on small screens, and the highlighted link */

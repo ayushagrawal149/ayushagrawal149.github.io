@@ -20,6 +20,7 @@ Then open http://localhost:8000.
 ## Common edits
 
 - **New resume:** replace `assets/Ayush_Agrawal_Resume.pdf`. Keep the file name.
+- **Dark or light first:** the site opens in dark mode. To open in light mode, change `data-mode="dark"` to `data-mode="light"` on the second line of `index.html`, and swap `light` for `dark` in the short script in its head.
 - **Top photo:** replace `assets/img/cdc-talk.webp` (wide) and `assets/img/cdc-talk-phone.webp` (tall).
 - **About me:** edit the text inside `<dialog ... id="about">` near the end of `index.html`. It opens from the About me button.
 - **Expertise loop speed:** change `EVERY` in `js/site.js`. It is in milliseconds.
