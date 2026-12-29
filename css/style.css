@@ -234,6 +234,7 @@ footer .wrap { text-align: center; }
 .win-body figure > .media { aspect-ratio: 16 / 9; }
 .win-body svg text { font-family: var(--font); }
 figcaption { font-size: 14.5px; line-height: 1.45; color: var(--ink-2); margin-top: 9px; }
+.win-body .points { margin: 0 0 18px; padding-left: 22px; display: grid; gap: 9px; }
 .refs { display: flex; flex-wrap: wrap; gap: 6px 22px; font-weight: 650; }
 .bars { padding: 22px; border: 1px solid var(--rule); border-radius: 8px; background: #fff; color: #11161d; font-size: 15px; line-height: 1.3; }
 .bars h5 { margin: 0 0 14px; font: 700 16px/1.3 var(--font); }
